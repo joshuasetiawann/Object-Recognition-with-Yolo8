@@ -2,7 +2,7 @@
 
 # 🎯 Object Recognition with YOLOv8
 
-**Real-time object detection and recognition powered by [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics).**
+**Image, video, and webcam object detection powered by [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics).**
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Ultralytics](https://img.shields.io/badge/YOLOv8-Ultralytics-00FFFF.svg)](https://docs.ultralytics.com/)
@@ -15,12 +15,18 @@
 
 ## 📖 Overview
 
-This project provides a clean, ready-to-use pipeline for **object recognition** using the
+This project provides command-line tools for **object detection** using the
 **YOLOv8** model family. It supports detection on **images**, **videos**, and a **live webcam**
 stream, as well as **training** your own custom model on a labeled dataset.
 
 The codebase is organized so you can go from zero to running inference in a couple of commands,
 while keeping training, configuration, and outputs neatly separated.
+
+## Start with your own media
+
+Use `src/detect.py` for inference and `src/train.py` for a labeled custom dataset. Example filenames in this README are placeholders: supply your own image/video or use a connected camera. Model weights and training data are not bundled, and first use may download weights.
+
+[Install](#-getting-started) · [Run detection](#-usage) · [Train a model](#-training-a-custom-model) · [Source](src/)
 
 ## ✨ Features
 
